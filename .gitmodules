@@ -1,0 +1,3 @@
+[submodule "Plugins/YarnSpinner-Unreal"]
+	path = Plugins/YarnSpinner-Unreal
+	url = https://github.com/HanifNaOH/YarnSpinner-Unreal
